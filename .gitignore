@@ -1,0 +1,28 @@
+# Secrets & Local Credentials (NEVER commit)
+.env
+.env.*
+**/secrets.h
+secrets.h
+
+# STM32CubeIDE Build Artifacts
+firmware/Debug/
+firmware/Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.launch
+.metadata/
+.settings/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
